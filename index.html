@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Weather</title>
+</head>
+<body>
+  <section id="home" class="home">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary py-5 ">
+  <div class="container">
+    <div class="d-flex align-items-center">
+    <img src="./images/logo.png" alt="" class="me-md-0 me-3">
+    <div class="d-flex flex-column">
+      <a class="navbar-brand ms-md-3 ms-0" href="#">Weather</a>
+      <small class="ms-md-3 ms-0">tagline goes here</small>
+    </div>
+  </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-list text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mt-md-0 mt-5 mb-5 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active me-4 rounded-pill mt-md-0 mt-2 text-center px-md-3" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#">News</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#">Live Cameras</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#">Photos</a>
+        </li>
+        <li class="nav-item">
+          <a id="contactLink" class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#contact">Contact</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+    </nav>
+    <section class="bg-img position-relative pt-5">
+        <div class="container pt-5">
+            <form class=" position-relative">
+				<input class="form-control py-3 rounded-pill border-0" type="text" placeholder="Find your location..." id="search">
+				<input class="btn btn-info rounded-pill me-2 px-4 py-2 text-white position-absolute end-0 top-50 translate-middle-y" type="button" value="Find" id="submit">
+			</form>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div id="weatherData" class="row g-0">
+                
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+		<div class="container pt-5">
+		  <div class="row ">
+		    <div class="col-md-8">
+		      <form action="#" class="position-relative">
+			    <input class="form-control py-3 border-0 rounded-pill" type="text" placeholder="Enter your email to subscribe...">
+			    <button class="btn btn-info text-white py-2 px-4 position-absolute top-50 end-0 me-2 translate-middle-y rounded-pill">Subscribe</button>
+		      </form>
+		    </div>
+			<div class="col-md-3">
+				<div class="social-links d-flex mt-md-0 mt-4">
+					<a href="#"><i class="fa-brands one me-3 fa-facebook-f rounded-circle"></i></a>
+					<a href="#"><i class="fa-brands one me-3 fa-twitter rounded-circle"></i></a>
+					<a href="#"><i class="fa-brands one me-3 fa-google rounded-circle"></i></a>
+					<a href="#"><i class="fa-brands one me-3 fa-pinterest-p rounded-circle"></i></a>
+				</div>
+			</div>
+		</div>
+          <p class="mt-md-5 mt-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+	</footer>
+  </section>
+  <section id="contact" class="contact d-none overflow-hidden min-vh-100 ">
+  <nav class="navbar navbar-expand-lg bg-body-tertiary py-5 ">
+  <div class="container">
+    <div class="d-flex align-items-center">
+    <img src="./images/logo.png" alt="" class="me-md-0 me-3">
+    <div class="d-flex flex-column">
+      <a class="navbar-brand ms-md-3 ms-0" href="#">Company name</a>
+      <small class="ms-md-3 ms-0">tagline goes here</small>
+    </div>
+  </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-list text-white"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mt-md-0 mt-5 mb-5 mb-lg-0">
+        <li class="nav-item">
+          <a id="homeLink" class="nav-link  me-4 rounded-pill mt-md-0 mt-2 text-center px-md-3" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#">News</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#">Live Cameras</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#">Photos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active me-4 rounded-pill  mt-md-0 mt-2 px-md-3 text-center" href="#contact">Contact</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+  </nav>
+  <div class="py-5">
+  <div class="container">
+  <div class="contact-input rounded-pill ps-4 w-100 py-4"><a id="backHome" class="text-secondary text-decoration-none">Home</a><span><i class="fa-solid fa-arrow-right fa-1 ms-2 me-2"></i>Contact</span>
+	</div>
+  </div>
+  <div class="container">
+        <div class="row">
+          <div class="col-md-5 ms-md-3 map mt-5 rounded-5">
+            <img src="./images/weather-forecast-map-semi-flat-color-object-vector.jpg" class="w-100 rounded-4 p-2" alt="">
+            <div class="contact-info mt-3 p-2">
+									<p><i class="fa-solid  me-2 fa-location"></i>Company Name INC.<br>2803 Avenue Street, Los Angeles</p>
+                  <span class="me-3"><i class="fa-solid fa-phone me-2"></i>+1 800 314 235</span>
+									<span class="me-3"><i class="fa-solid fa-envelope me-2"></i>contact@companyname.com</span>
+						</div>	
+					</div>
+          <div class="col-md-6 ms-md-5 mt-5 contact-details">
+            <h2 class="text-white">Contact us</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi consectetur inventore ducimus, facilis, numquam id soluta omnis eius recusandae nesciunt vero repellat harum cum. Nisi facilis odit hic, ipsum sed!</p>
+            <form action="#" class="contact-form">
+								<div class="row">
+									<div class="col-md-6 "><input type="text" placeholder="Your name..."></div>
+									<div class="col-md-6"><input type="text" placeholder="Email Addresss..."></div>
+								</div>
+								<div class="row">
+									<div class="col-md-6 "><input type="text" placeholder="Company name..."></div>
+									<div class="col-md-6 "><input type="text" placeholder="Website..."></div>
+								</div>
+								<textarea class="form-control" placeholder="Message..."></textarea>
+								<div class="d-flex justify-content-end align-items-center ">
+									<button class="btn btn-info rounded-pill text-white px-3">submit</button>
+								</div>
+							</form>
+          </div>
+          </div>
+  </div>
+  </div>
+  </div>
+  <footer>
+		<div class="container pt-5">
+		  <div class="row ">
+		    <div class="col-md-8">
+		      <form action="#" class="position-relative">
+			    <input class="form-control py-3 border-0 rounded-pill" type="text" placeholder="Enter your email to subscribe...">
+			    <button class="btn btn-info text-white py-2 px-4 position-absolute top-50 end-0 me-2 translate-middle-y rounded-pill">Subscribe</button>
+		      </form>
+		    </div>
+			<div class="col-md-3">
+				<div class="social-links d-flex mt-md-0 mt-4">
+					<a href="#"><i class="fa-brands one me-3 fa-facebook-f rounded-circle"></i></a>
+					<a href="#"><i class="fa-brands one me-3 fa-twitter rounded-circle"></i></a>
+					<a href="#"><i class="fa-brands one me-3 fa-google rounded-circle"></i></a>
+					<a href="#"><i class="fa-brands one me-3 fa-pinterest-p rounded-circle"></i></a>
+				</div>
+			</div>
+		</div>
+          <p class="mt-md-5 mt-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+	</footer>
+  </section>
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
